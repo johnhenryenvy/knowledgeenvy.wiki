@@ -6,13 +6,13 @@ It's a constantly evolving document describing best practices
 - Best Practices
 - Code Samples
 
-### Tips
+## Best Practices
 These are best practices that we've come up with for developing tests.
 
-#### Certification
+### Certification
 Get Optimizely certified! You'll thank yourself!
 
-#### Global Objects
+### Global Objects
 Create top-level objects with unique names to avoid collisions between experiments.
 
 experiment:
@@ -28,9 +28,6 @@ variation:
 ```javascript
 window.uniqueExperimentName.start();
 ```
-
-
-#### Global Window Object
 
 ###Waiting for elements to appear on page
 Do not wait an arbitrary amount of milliseconds to start an experiment using setTimeout.
@@ -60,7 +57,7 @@ Instead, wait for specific elements to load using setInterval
   }
   ```
 
-####Adding Behavior to elements not yet on page
+###Adding Behavior to elements not yet on page
 If you need to add add behavior to an object that will appear on the page later,
 there is no need to wait.
 
@@ -128,20 +125,19 @@ Note: sometimes anchoring to the right is what you should do.
 Try to determine what you should do by changing the size of your screen and seeing
 what it does to the experiment.
 
-### Code Samples
+## Code Samples
 
-#### Set location
+### Set location
 Set the location of the current window.
 
 ```javascript
 window.location.href = '<new location>';
 ```
 
-#### Get Parameters (jQuery Plugin)
+### Get Parameters (jQuery Plugin)
 Get read parameters from search query, hash string, or both!
  - [View gist](https://gist.github.com/johnhenryenvy/b8942ee433eded4785ae)
 
-#### Initialize Conditionally (jQuery Plugin)
+### Initialize Conditionally (jQuery Plugin)
 Run a function based on a number of conditions.
  - [View gist](https://gist.github.com/johnhenryenvy/0ba6a9cd3f9cfd18dd75)
-
